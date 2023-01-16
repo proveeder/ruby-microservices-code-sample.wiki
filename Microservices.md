@@ -35,6 +35,6 @@ To start any of these services configure .env file from .env.example or change t
 bin/puma
 ```
 
-Interaction diagram
+# Interaction diagram
 
 ![interaction diagram](https://github.com/proveeder/ruby-microservices-code-sample/blob/main/readme-images/interaction-diagram.png)
